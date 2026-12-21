@@ -1,0 +1,16 @@
+{
+  "tokenCsv": "api_user_tokens.csv",
+  "operations": {
+    "get": 100,
+    "post": 0,
+    "put": 0
+  },
+  "load": {
+    "baselineRequestsPerSecond": 10,
+    "warmupSeconds": 300,
+    "spikeRequestsPerSecond": 100,
+    "spikeDuration": 120,
+    "recoverySeconds": 600,
+    "cycles": 3
+  }
+}

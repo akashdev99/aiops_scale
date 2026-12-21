@@ -1,0 +1,11 @@
+{
+  "tokenCsv": "api_user_tokens.csv",
+  "load": {
+    "requestsPerSecond": [200, 300, 500, 700, 900, 1000],
+    "spikeDuration": 120
+  },
+  "limits": {
+    "maxP95Millis": 500,
+    "maxFailedPercent": 1
+  }
+}
